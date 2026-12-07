@@ -9,6 +9,10 @@ Basalt server.
 > LM Studio itself is closed-source, so a fork is not possible — an official plugin (generator)
 > is the supported way to add an external inference backend. This plugin is that integration.
 
+![basalt-connect in the LM Studio model picker](docs/screenshots/model-picker.png)
+
+![Chatting with Basalt through basalt-connect — the config panel shows the live server status line (context length, slots, vision)](docs/screenshots/chat-generator-panel.png)
+
 ## Features
 
 - **Auto-discovery** — on plugin start it reads `GET /v1/models` from the default URL
