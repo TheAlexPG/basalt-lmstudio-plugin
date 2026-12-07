@@ -1,0 +1,6 @@
+{
+  "type": "plugin",
+  "runner": "node",
+  "name": "basalt-connect",
+  "revision": 1
+}

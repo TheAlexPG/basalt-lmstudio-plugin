@@ -1,0 +1,21 @@
+{
+  "name": "lms-plugin-basalt-connect",
+  "version": "0.1.0",
+  "description": "Basalt server support for LM Studio — chat with Basalt (OpenAI-compatible) models from the LM Studio UI",
+  "main": "index.js",
+  "scripts": {
+    "dev": "lms dev",
+    "push": "lms push"
+  },
+  "author": "TheAlexPG",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@lmstudio/sdk": "1.4.0",
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  }
+}
