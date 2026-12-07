@@ -1,6 +1,6 @@
 {
   "name": "lms-plugin-basalt-connect",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Basalt server support for LM Studio — chat with Basalt (OpenAI-compatible) models from the LM Studio UI",
   "main": "index.js",
   "scripts": {

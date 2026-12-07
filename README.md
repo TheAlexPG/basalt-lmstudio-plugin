@@ -16,6 +16,12 @@ Basalt server.
   modalities (e.g. `Qwen4-35B-A3B · 256K ctx · text+image`). If you configured a
   different server URL, the discovered list may be empty or stale — `auto` always
   follows the configured server, and `custom` accepts any model id.
+- **Server status line** — at plugin start the config panel subtitle shows the live
+  server snapshot from Basalt's `/health`, `/slots` and `/status`: model, context
+  length, concurrency (`8 slots (2 busy)`, queued requests) and vision state, e.g.
+  `Server now: Qwen4-35B-A3B · 256K ctx · 8 slots (0 busy) · vision on`.
+  The snapshot refreshes when the plugin (re)loads — toggle the plugin off/on or
+  restart LM Studio for an update. Basalt Monitor shows real-time slot usage.
 - **`auto` mode** (default) — always talks to whatever model Basalt currently has loaded.
 - **`custom` mode** — type any model id the server can load.
 - **Reasoning streaming** — Basalt's `reasoning_content` is forwarded into LM Studio's thinking
