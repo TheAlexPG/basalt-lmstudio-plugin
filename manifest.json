@@ -1,7 +1,7 @@
 {
   "type": "plugin",
   "runner": "node",
-  "owner": "thealexpg",
+  "owner": "bromson",
   "name": "basalt-connect",
-  "revision": 2
+  "revision": 1
 }
